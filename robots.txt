@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
 
-# Private preview: remove this restriction only after privacy and launch approval.
+Sitemap: https://aboveform.co.uk/sitemap.xml
